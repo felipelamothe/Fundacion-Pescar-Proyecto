@@ -1,8 +1,12 @@
-# Fundacion-Pescar-Proyecto
-
 # Cancha5 - Motor de turnos
 
-Proyecto Fundación Pescar. Script en JavaScript que simula la reserva de turnos de Cancha5: valida la disponibilidad, aplica descuentos, calcula el IVA y muestra el resumen de facturación por consola.
+Proyecto Integrador de Fundación Pescar. Script en JavaScript que simula la reserva de turnos de Cancha5: valida la disponibilidad, aplica descuentos, calcula el IVA y muestra el resumen de facturación por consola.
+
+## Ficha del emprendimiento
+
+- **Plataforma:** Cancha5
+- **Rubro:** Deportes y recreación
+- **Propuesta de valor:** plataforma integral de gestión y reserva de canchas de fútbol 5. Los jugadores ven los horarios libres y reservan solos, sin llamar ni escribir por WhatsApp. El complejo organiza turnos, asistencias y pagos en una agenda digital.
 
 ## Requisitos
 
@@ -21,7 +25,7 @@ No tiene dependencias externas, así que no hace falta `npm install`.
 ```bash
 git clone https://github.com/felipelamothe/Fundacion-Pescar-Proyecto.git
 cd Fundacion-Pescar-Proyecto
-node motor_turnos.js
+node Modulo2/motor_turnos.js
 ```
 
 ## Reglas de negocio
@@ -41,7 +45,9 @@ node motor_turnos.js
 
 ## Estructura
 
-- `motor_turnos.js`: constantes del negocio, la función `processBooking()` y los tres escenarios.
+- `Modulo1/`: ficha del emprendimiento, diccionario de datos, diagrama de flujo y pseudocódigo (PDF).
+- `Modulo2/motor_turnos.js`: constantes del negocio, la función `processBooking()` y los tres escenarios.
+- `.gitignore`: archivos y carpetas que no se suben al repositorio.
 - `README.md`: este archivo.
 
 ## Limitaciones actuales
